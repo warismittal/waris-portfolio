@@ -9,7 +9,7 @@ I'm Waris, a Computer Science student at Thapar Institute of Engineering and Tec
 
 ---
 
-## What's inside
+## What's inside this 
 
 | Chapter | What you'll find |
 | --- | --- |
